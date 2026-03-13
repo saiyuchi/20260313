@@ -1,0 +1,47 @@
+*{
+    border: solid 1px black;
+
+}
+html{
+    border: solid 1px red;
+    background-color: lightcyan;
+    height: 100%;
+    width: 100%;
+}
+.card{
+    border: solid 5px #8B4513;
+    background-color: lightyellow;
+    display: flex;
+    height: 100vh; /* 使卡片充滿視窗高度 */
+    width: 50%;
+    margin: 0 auto;
+}
+.left {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.right {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto; /* 如果內容太多，可以滾動 */
+}
+.button {
+    background-color: #8B4513;
+    color: white;
+    font-size: 15px;
+    padding: 10px 20px;
+    margin: 10px 0 20px 0;
+    text-align: center;
+    border-radius: 5px;
+}
+.button a {
+    color: white;
+    text-decoration: none;
+}
